@@ -1,0 +1,15 @@
+# Build & Publish outputs (PRONTO.exe vai na Release do GitHub)
+bin/
+obj/
+publish/
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.cache
+
+# Arquivos temporários / runtime
+*.lic
+*.ver
+*.log
